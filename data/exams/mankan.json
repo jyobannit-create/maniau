@@ -6,26 +6,17 @@
   "organizer": "公益財団法人 マンション管理センター",
   "officialUrl": "https://www.mankan.org/",
   "fee": "9,400円",
-  "examType": "fixed",
+  "examType": "tbd",
+  "tbdNote": "2026年度(令和8年度)試験(11/29実施)は終了(合格発表は2027年1月8日予定)。次回(2027年度・令和9年度)の日程は未発表(2026-11-30時点)",
   "description": "マンション管理組合の運営や大規模修繕をコンサルティングする国家資格。管理業務主任者・宅建と試験範囲が重なるため、不動産系資格の同年トリプル受験の一角として人気です。試験は年1回、11月の最終日曜日。",
   "seoTitle": "マンション管理士 2026年度の申込期間と試験日｜管理業務主任者との併願日程",
   "seoDescription": "マンション管理士2026年度の申込期間と試験日を、マンション管理センターの公式情報をもとに毎週更新。インターネット申込と郵送申込で締切が異なり、試験は年1回11月です。管理業務主任者・宅建との併願プラン、締切までの残り日数もまとめています。公式の申込ページへワンクリックで移動できます。",
-  "sessions": [
-    {
-      "label": "2026年度(令和8年度)試験",
-      "examDate": "2026-11-29",
-      "applications": [
-        { "method": "インターネット申込", "start": "2026-08-03", "end": "2026-09-30", "endTime": "16:00" },
-        { "method": "郵送申込", "start": "2026-08-03", "end": "2026-08-31", "note": "消印有効" }
-      ],
-      "resultDate": "2027-01-08"
-    }
-  ],
+  "sessions": [],
   "affiliate": { "label": "LECのマンション管理士講座・書籍を見る", "url": "https://px.a8.net/svt/ejp?a8mat=4B8B4T+BQPSAA+1G62+656YQ", "note": "A8.net経由・LECオンライン(東京リーガルマインド)・2026-07-28提携承認" },
   "sources": [
     { "url": "https://www.mankan.org/", "note": "公式(マンション管理センター)" },
     { "url": "https://www.mlit.go.jp/report/press/content/002003936.pdf", "note": "公式(国土交通省 報道発表・令和8年度マンション管理士試験の実施について)" },
     { "url": "https://studying.jp/mankan/about-more/mankan-schedule.html", "note": "スタディング" }
   ],
-  "lastVerified": "2026-11-23"
+  "lastVerified": "2026-11-30"
 }
