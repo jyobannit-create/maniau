@@ -24,7 +24,8 @@
 - build.mjs の自動 description(cbt型)が、fee が分かっていても「受験料・申込方法・試験会場は公式サイトでご確認ください」と出す。kihon-joho 等で受験料を答えられていない(2026-10-16 ドライランの V5 指摘)
 
 ## 次回への申し送り
-- 2026-11-23: boki に M4(FAQ)を試したが V4 で破棄。boki の既存 seoTitle/seoDescription が R001 違反(正式名称「日商簿記検定」が無く「日商簿記2級・3級」)で、boki は **M1 を先に**やる必要がある(例: 「日商簿記検定 2級・3級 …｜統一試験とネット試験の申込期間」。幅36以内に注意)。FAQ案(4問・JSON範囲内)と build.mjs の opt-in faq 描画(`exam.faq` → h2「よくある質問」+FAQPage JSON-LD。他ページ出力は不変で V2 合格)は今回の実装がそのまま使える
-- 一般則: V4 は「既存の title/description の R001 違反」でも M3〜M5 を落とす。M3〜M5 を選ぶ前に select 候補の現 title の正式名称を確認し、欠けていれば先に M1/M2 を行う
-- 次回候補: boki(M1)、eisei-kanri / oyo-joho / gyoseishoshi(回帰アラート)。kihon-joho/shikisai/kikenbutsu は引き続き飛ばす
-- seo-scan は exit 2(重大な順位下落)だった(今回通知対象)
+- 2026-11-30: oyo-joho に M1 を2案試したが V5 の高指摘(description/本文に現況がない)で破棄。M1 単独では通らない。次に oyo-joho を選ぶなら **M3(導入文 `description` の補強)**: 「CBTは期間内に会場・日時を自分で予約する(固定の試験日はない)」「前期は申込締切済・後期の申込はこれから」を JSON の範囲で書く(根拠: sessions の examNote)。その後 M1 で「試験日」「申し込み」表記に揃える。seoDescription に具体日付は書けない(R002)
+- 恒久ルール候補(人間レビュー用): 検索語は「申し込み」が「申込」より優勢(oyo-joho 実測)。title/description は「申し込み」表記を優先する
+- 要人間判断候補: 固定の試験日がない cbt/期間型ページで、seoDescription の日付禁止(R002)が V5 高指摘の原因になり続けている。R002 を「期間型は日付を書いてよい」に緩めるか人間判断(kihon-joho/denko2/oyo-joho で同じ構図)
+- 次回候補: eisei-kanri / gyoseishoshi / it-passport(回帰アラート)。boki は M1(正式名称「日商簿記検定」)が必要なら再浮上。kihon-joho/shikisai/kikenbutsu は引き続き飛ばす
+- seo-scan は exit 0(重大な順位下落なし)
