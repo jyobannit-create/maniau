@@ -24,8 +24,7 @@
 - build.mjs の自動 description(cbt型)が、fee が分かっていても「受験料・申込方法・試験会場は公式サイトでご確認ください」と出す。kihon-joho 等で受験料を答えられていない(2026-10-16 ドライランの V5 指摘)
 
 ## 次回への申し送り
-- 2026-11-30: oyo-joho に M1 を2案試したが V5 の高指摘(description/本文に現況がない)で破棄。M1 単独では通らない。次に oyo-joho を選ぶなら **M3(導入文 `description` の補強)**: 「CBTは期間内に会場・日時を自分で予約する(固定の試験日はない)」「前期は申込締切済・後期の申込はこれから」を JSON の範囲で書く(根拠: sessions の examNote)。その後 M1 で「試験日」「申し込み」表記に揃える。seoDescription に具体日付は書けない(R002)
-- 恒久ルール候補(人間レビュー用): 検索語は「申し込み」が「申込」より優勢(oyo-joho 実測)。title/description は「申し込み」表記を優先する
-- 要人間判断候補: 固定の試験日がない cbt/期間型ページで、seoDescription の日付禁止(R002)が V5 高指摘の原因になり続けている。R002 を「期間型は日付を書いてよい」に緩めるか人間判断(kihon-joho/denko2/oyo-joho で同じ構図)
-- 次回候補: eisei-kanri / gyoseishoshi / it-passport(回帰アラート)。boki は M1(正式名称「日商簿記検定」)が必要なら再浮上。kihon-joho/shikisai/kikenbutsu は引き続き飛ばす
+- 2026-12-07: oyo-joho に M3(導入文の補強)を試したが、V5 高指摘が既存 seoDescription(「公式の申込ページへワンクリック」がaffiliate CTAと矛盾・日付なし)で破棄。導入文自体への指摘はなし。次に oyo-joho を選ぶなら **M2(seoDescription)で「公式の申込ページへワンクリック」の一文を削除**し、「固定の試験日はなく期間内に予約」「申込は前期終了・後期あり」を日付なしで入れる。「毎週更新」も外す案(lastVerified とのズレ)。M3の導入文案は破棄済みなので再度書く必要あり
+- 要人間判断候補: (1) 全ページ共通の seoDescription テンプレ「公式の申込ページへはこのページからワンクリックで移動できます」が affiliate 設定済みページでは事実と異なる (2) oyo-joho の examType が fixed のまま(実態は期間内予約のCBT) (3) R002 の緩和(前回から継続)
+- 次回候補: eisei-kanri / fp / boki(boki は既存 seoTitle が正式名称を欠き R001 違反。M1 が先)。kihon-joho/shikisai/kikenbutsu は引き続き飛ばす
 - seo-scan は exit 0(重大な順位下落なし)
