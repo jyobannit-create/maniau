@@ -24,7 +24,7 @@
 - build.mjs の自動 description(cbt型)が、fee が分かっていても「受験料・申込方法・試験会場は公式サイトでご確認ください」と出す。kihon-joho 等で受験料を答えられていない(2026-10-16 ドライランの V5 指摘)
 
 ## 次回への申し送り
-- 2026-12-07: oyo-joho に M3(導入文の補強)を試したが、V5 高指摘が既存 seoDescription(「公式の申込ページへワンクリック」がaffiliate CTAと矛盾・日付なし)で破棄。導入文自体への指摘はなし。次に oyo-joho を選ぶなら **M2(seoDescription)で「公式の申込ページへワンクリック」の一文を削除**し、「固定の試験日はなく期間内に予約」「申込は前期終了・後期あり」を日付なしで入れる。「毎週更新」も外す案(lastVerified とのズレ)。M3の導入文案は破棄済みなので再度書く必要あり
-- 要人間判断候補: (1) 全ページ共通の seoDescription テンプレ「公式の申込ページへはこのページからワンクリックで移動できます」が affiliate 設定済みページでは事実と異なる (2) oyo-joho の examType が fixed のまま(実態は期間内予約のCBT) (3) R002 の緩和(前回から継続)
-- 次回候補: eisei-kanri / fp / boki(boki は既存 seoTitle が正式名称を欠き R001 違反。M1 が先)。kihon-joho/shikisai/kikenbutsu は引き続き飛ばす
-- seo-scan は exit 0(重大な順位下落なし)
+- 2026-12-14: boki1 に M1(seoTitle を正式名称「日商簿記検定1級」化)を試したが、V5 高指摘が既存 seoDescription(略称・「2026年度」)で破棄。次に boki1 を選ぶなら **M2 で description を「日商簿記検定1級の試験日程(統一試験は6月・11月の年2回)と申込期間・締切を一覧で確認」型に書き直し(年度・日付なし)**、公開後に M1(title案: 「日商簿記検定1級の試験日程・申し込み｜6月・11月の統一試験」V1〜V4・V6合格済み)。「ネット試験はなく」は「1級は統一試験のみ」と言い換える
+- 同じ構造の失敗が続いている(既存 title/description の片方が R001/R002 違反だと M1/M2 単独では V5 を通らない)。要人間判断候補: 既存 seoTitle/seoDescription が R001/R002 違反のページに限り、title+description の同時改修(M1+M2)を1手法として許可するか
+- boki(11.9→43.9位)・fp・oyo-joho も回帰アラート。boki は seoTitle が正式名称を欠き R001 違反(M1が先)。kihon-joho/shikisai/kikenbutsu は引き続き飛ばす
+- seo-scan は exit 2(重大な順位下落あり)
