@@ -79,94 +79,102 @@
       "impressions": 701,
       "ctr": 0.0029,
       "position": 27.38
+    },
+    {
+      "start": "2026-12-12",
+      "end": "2026-12-18",
+      "clicks": 2,
+      "impressions": 391,
+      "ctr": 0.0051,
+      "position": 25.96
     }
   ],
   "actions": [],
   "queue": [
     {
       "rank": 1,
-      "slug": "boki1",
-      "reason": "回帰アラート(9.2→15.2位)"
-    },
-    {
-      "rank": 1,
       "slug": "boki",
-      "reason": "回帰アラート(11.9→43.9位)"
+      "reason": "回帰アラート(11.9→49.3位)"
     },
     {
       "rank": 1,
       "slug": "fp",
-      "reason": "回帰アラート(10→32.4位)"
+      "reason": "回帰アラート(10.3→46.2位)"
     },
     {
       "rank": 1,
       "slug": "oyo-joho",
-      "reason": "回帰アラート(15→35.1位)"
+      "reason": "回帰アラート(15.2→42.5位)"
     },
     {
       "rank": 1,
       "slug": "eisei-kanri",
-      "reason": "回帰アラート(32.5→48.6位)"
+      "reason": "回帰アラート(34.3→47.4位)"
+    },
+    {
+      "rank": 1,
+      "slug": "hoikushi",
+      "reason": "回帰アラート(24.9→34.5位)"
     },
     {
       "rank": 1,
       "slug": "it-passport",
-      "reason": "回帰アラート(20.9→29位)"
-    },
-    {
-      "rank": 1,
-      "slug": "gyoseishoshi",
-      "reason": "回帰アラート(14.5→21位)"
+      "reason": "回帰アラート(22.3→29.7位)"
     },
     {
       "rank": 1,
       "slug": "mankan",
-      "reason": "回帰アラート(16.7→20.9位)"
+      "reason": "回帰アラート(16.5→22.7位)"
+    },
+    {
+      "rank": 1,
+      "slug": "boki1",
+      "reason": "回帰アラート(9.8→14.6位)"
     },
     {
       "rank": 2,
       "slug": "kihon-joho",
-      "reason": "titleLint: 「試験日」系クエリが計194表示あるが title/description に無い"
+      "reason": "titleLint: 「試験日」系クエリが計190表示あるが title/description に無い"
     },
     {
       "rank": 2,
       "slug": "denko2",
-      "reason": "titleLint: 「試験日」系クエリが計126表示あるが title/description に無い"
+      "reason": "titleLint: 「試験日」系クエリが計150表示あるが title/description に無い"
     },
     {
       "rank": 3,
       "slug": "kikenbutsu",
-      "reason": "CTR機会(9.4位・表示2970・逃し64click/90d)"
+      "reason": "CTR機会(9.7位・表示2710・逃し56click/90d)"
     },
     {
       "rank": 3,
       "slug": "shikisai",
-      "reason": "CTR機会(5.9位・表示1089・逃し31click/90d)"
+      "reason": "CTR機会(6.2位・表示981・逃し26click/90d)"
     },
     {
       "rank": 4,
       "slug": "toeic",
-      "reason": "11〜20位で表示多(14.8位・表示1447)"
+      "reason": "11〜20位で表示多(14.9位・表示1301)"
     },
     {
       "rank": 4,
       "slug": "fp1",
-      "reason": "11〜20位で表示多(11.9位・表示760)"
+      "reason": "11〜20位で表示多(13.3位・表示556)"
     },
     {
       "rank": 4,
       "slug": "g-kentei",
-      "reason": "11〜20位で表示多(12.3位・表示562)"
+      "reason": "11〜20位で表示多(12.5位・表示568)"
     },
     {
       "rank": 4,
       "slug": "kangyo",
-      "reason": "11〜20位で表示多(12.6位・表示648)"
+      "reason": "11〜20位で表示多(12.6位・表示505)"
     },
     {
       "rank": 4,
       "slug": "e-shiken",
-      "reason": "11〜20位で表示多(13.0位・表示221)"
+      "reason": "11〜20位で表示多(12.6位・表示184)"
     }
   ]
 }

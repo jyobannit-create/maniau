@@ -24,7 +24,6 @@
 - build.mjs の自動 description(cbt型)が、fee が分かっていても「受験料・申込方法・試験会場は公式サイトでご確認ください」と出す。kihon-joho 等で受験料を答えられていない(2026-10-16 ドライランの V5 指摘)
 
 ## 次回への申し送り
-- 2026-12-14: boki1 に M1(seoTitle を正式名称「日商簿記検定1級」化)を試したが、V5 高指摘が既存 seoDescription(略称・「2026年度」)で破棄。次に boki1 を選ぶなら **M2 で description を「日商簿記検定1級の試験日程(統一試験は6月・11月の年2回)と申込期間・締切を一覧で確認」型に書き直し(年度・日付なし)**、公開後に M1(title案: 「日商簿記検定1級の試験日程・申し込み｜6月・11月の統一試験」V1〜V4・V6合格済み)。「ネット試験はなく」は「1級は統一試験のみ」と言い換える
-- 同じ構造の失敗が続いている(既存 title/description の片方が R001/R002 違反だと M1/M2 単独では V5 を通らない)。要人間判断候補: 既存 seoTitle/seoDescription が R001/R002 違反のページに限り、title+description の同時改修(M1+M2)を1手法として許可するか
-- boki(11.9→43.9位)・fp・oyo-joho も回帰アラート。boki は seoTitle が正式名称を欠き R001 違反(M1が先)。kihon-joho/shikisai/kikenbutsu は引き続き飛ばす
-- seo-scan は exit 2(重大な順位下落あり)
+- 2026-12-21: eisei-kanri に M2 を2回試すも V5 高指摘(申込方法・申込書の入手先が data に無く書けない/自動title『調べ方』)で破棄。eisei-kanri は data に申込方法情報が無い限り M2 不可。要人間判断候補: (a) 既存 title/description が R001/R002 違反のページは M1+M2 同時改修を1手法として許可 (b) 自動生成title(seoTitle未設定)の改善を許可
+- boki / fp / boki1 / oyo-joho は既存 seoTitle・seoDescription の両方が R001/R002 違反(「2026年度」「ワンクリック」)。単独手法は V5 を通らない状況が継続(12/14に続き連続失敗)
+- seo-scan 回帰: boki 11.9→49.3位, fp 10.3→46.2位, oyo-joho 15.2→42.5位
