@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-28",
+  "snapshot": "2026-12-28.json",
+  "partial": false,
+  "totalFindings": 27,
+  "actionable": 18,
+  "hasHighRegression": true,
+  "recentlyChangedPages": [],
+  "findings": {
+    "regressions": [
+      {
+        "page": "https://maniau-shikaku.com/exams/boki1/",
+        "slug": "boki1",
+        "before": 9.6,
+        "after": 18.5,
+        "delta": 8.9,
+        "impressions": 238,
+        "severity": "high"
+      },
+      {
+        "page": "https://maniau-shikaku.com/",
+        "slug": null,
+        "before": 7.5,
+        "after": 15.3,
+        "delta": 7.8,
+        "impressions": 47,
+        "severity": "high"
+      },
+      {
+        "page": "https://maniau-shikaku.com/exams/fp/",
+        "slug": "fp",
+        "before": 11.6,
+        "after": 56.7,
+        "delta": 45.1,
+        "impressions": 161,
+        "severity": "medium"
+      },
+      {
+        "page": "https://maniau-shikaku.com/exams/boki/",
+        "slug": "boki",
+        "before": 13.5,
+        "after": 56.9,
+        "delta": 43.4,
+        "impressions": 196,
+        "severity": "medium"
+      },
+      {
+        "page": "https://maniau-shikaku.com/exams/oyo-joho/",
+        "slug": "oyo-joho",
+        "before": 15.6,
+        "after": 48.6,
+        "delta": 33,
+        "impressions": 221,
+        "severity": "medium"
+      },
+      {
+        "page": "https://maniau-shikaku.com/exams/eisei-kanri/",
+        "slug": "eisei-kanri",
+        "before": 34.4,
+        "after": 50.2,
+        "delta": 15.8,
+        "impressions": 136,
+        "severity": "medium"
+      },
+      {
+        "page": "https://maniau-shikaku.com/exams/hoikushi/",
+        "slug": "hoikushi",
+        "before": 24.8,
+        "after": 39.4,
+        "delta": 14.6,
+        "impressions": 51,
+        "severity": "medium"
+      },
+      {
+        "page": "https://maniau-shikaku.com/exams/it-passport/",
+        "slug": "it-passport",
+        "before": 22.2,
+        "after": 33.7,
+        "delta": 11.5,
+        "impressions": 305,
+        "severity": "medium"
+      },
+      {
+        "page": "https://maniau-shikaku.com/exams/mankan/",
+        "slug": "mankan",
+        "before": 16.2,
+        "after": 26.6,
+        "delta": 10.4,
+        "impressions": 199,
+        "severity": "medium"
+      },
+      {
+        "page": "https://maniau-shikaku.com/exams/takken/",
+        "slug": "takken",
+        "before": 61.1,
+        "after": 67.1,
+        "delta": 6,
+        "impressions": 32,
+        "severity": "medium"
+      },
+      {
+        "page": "https://maniau-shikaku.com/exams/fp1/",
+        "slug": "fp1",
+        "before": 9.5,
+        "after": 15,
+        "delta": 5.5,
+        "impressions": 483,
+        "severity": "medium"
+      },
+      {
+        "page": "https://maniau-shikaku.com/exams/toeic/",
+        "slug": "toeic",
+        "before": 12,
+        "after": 16.4,
+        "delta": 4.4,
+        "impressions": 1231,
+        "severity": "medium"
+      }
+    ],
+    "ctrOpportunities": [
+      {
+        "page": "https://maniau-shikaku.com/exams/kikenbutsu/",
+        "slug": "kikenbutsu",
+        "impressions": 2371,
+        "position": 10.18,
+        "ctr": 0.0013,
+        "expectedCtr": 0.021,
+        "lostClicksPer90d": 46
+      },
+      {
+        "page": "https://maniau-shikaku.com/exams/shikisai/",
+        "slug": "shikisai",
+        "impressions": 818,
+        "position": 7.24,
+        "ctr": 0.0086,
+        "expectedCtr": 0.029,
+        "lostClicksPer90d": 17
+      },
+      {
+        "page": "https://maniau-shikaku.com/exams/e-shiken/",
+        "slug": "e-shiken",
+        "impressions": 155,
+        "position": 10.48,
+        "ctr": 0,
+        "expectedCtr": 0.02,
+        "lostClicksPer90d": 3
+      }
+    ],
+    "contentGaps": [
+      {
+        "query": "toeic 3月16日",
+        "impressions": 37,
+        "position": 31.51,
+        "matchedExam": "toeic",
+        "note": "既存ページはあるが下位/未対応"
+      }
+    ],
+    "titleLint": [
+      {
+        "slug": "kihon-joho",
+        "kind": "intent-missing",
+        "severity": "medium",
+        "detail": "「試験日」系クエリが計190表示あるが title/description に無い",
+        "topQuery": "基本情報技術者試験 試験日 いつでも",
+        "impressions": 190,
+        "approx": false
+      },
+      {
+        "slug": "denko2",
+        "kind": "intent-missing",
+        "severity": "medium",
+        "detail": "「試験日」系クエリが計150表示あるが title/description に無い",
+        "topQuery": "電気工事士 一種 試験日",
+        "impressions": 150,
+        "approx": false
+      }
+    ],
+    "risingQueries": [
+      {
+        "query": "危険物乙4試験日:2026 申し込み",
+        "impressions": 132,
+        "was": 0,
+        "clicks": 1,
+        "position": 10.26
+      },
+      {
+        "query": "基本情報技術者試験 試験日 いつでも",
+        "impressions": 126,
+        "was": 2,
+        "clicks": 0,
+        "position": 10.03
+      },
+      {
+        "query": "電気工事士 一種 試験日",
+        "impressions": 110,
+        "was": 0,
+        "clicks": 0,
+        "position": 17.21
+      },
+      {
+        "query": "乙4 試験日",
+        "impressions": 96,
+        "was": 14,
+        "clicks": 0,
+        "position": 9.88
+      },
+      {
+        "query": "乙四 試験日",
+        "impressions": 87,
+        "was": 1,
+        "clicks": 0,
+        "position": 10.39
+      },
+      {
+        "query": "危険物取扱者試験日:2026",
+        "impressions": 56,
+        "was": 1,
+        "clicks": 0,
+        "position": 8.8
+      },
+      {
+        "query": "危険物 乙4試験日:2026",
+        "impressions": 53,
+        "was": 0,
+        "clicks": 0,
+        "position": 9.64
+      },
+      {
+        "query": "危険物 乙4 試験日 東京 2026",
+        "impressions": 35,
+        "was": 3,
+        "clicks": 0,
+        "position": 8.71
+      },
+      {
+        "query": "色彩検定 冬季",
+        "impressions": 33,
+        "was": 9,
+        "clicks": 0,
+        "position": 6.79
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "date": "2026-09-10",
+      "commit": "78da1c5",
+      "pages": [
+        "shikisai",
+        "toeic",
+        "kangyo",
+        "mankan",
+        "e-shiken",
+        "g-kentei",
+        "oyo-joho",
+        "gyoseishoshi",
+        "fp1",
+        "fp",
+        "boki1",
+        "boki",
+        "kikenbutsu"
+      ],
+      "note": "P0-1: title/descriptionを情報一覧型に改修(答え完結型を解消)。P0-2: BreadcrumbList追加。"
+    }
+  ]
+}

@@ -24,6 +24,6 @@
 - build.mjs の自動 description(cbt型)が、fee が分かっていても「受験料・申込方法・試験会場は公式サイトでご確認ください」と出す。kihon-joho 等で受験料を答えられていない(2026-10-16 ドライランの V5 指摘)
 
 ## 次回への申し送り
-- 2026-12-21: eisei-kanri に M2 を2回試すも V5 高指摘(申込方法・申込書の入手先が data に無く書けない/自動title『調べ方』)で破棄。eisei-kanri は data に申込方法情報が無い限り M2 不可。要人間判断候補: (a) 既存 title/description が R001/R002 違反のページは M1+M2 同時改修を1手法として許可 (b) 自動生成title(seoTitle未設定)の改善を許可
-- boki / fp / boki1 / oyo-joho は既存 seoTitle・seoDescription の両方が R001/R002 違反(「2026年度」「ワンクリック」)。単独手法は V5 を通らない状況が継続(12/14に続き連続失敗)
-- seo-scan 回帰: boki 11.9→49.3位, fp 10.3→46.2位, oyo-joho 15.2→42.5位
+- 2026-12-28: 施策なし。boki1/fp/boki/oyo-joho は既存 seoTitle・seoDescription 両方が R001/R002 違反で、単独手法では3週連続 V5 を通らない。要人間判断(強く推奨): 「既存 title/description が R001/R002 違反のページは M1+M2 同時改修を1手法として許可」の可否。決まるまで同ページへの試行は空振りが続く
+- hoikushi: name が「保育士試験(後期)」のまま次回は令和9年前期(2027-04-17)。名称の更新は /update-exams の責務(要人間判断)。表示数が少なくSEO施策の優先度は低い
+- seo-scan 回帰(12-28): boki1 9.6→18.5, fp 11.6→56.7, boki 13.5→56.9, oyo-joho 15.6→48.6。週次KPI 12/19〜25: クリック0/表示435/56.78位
